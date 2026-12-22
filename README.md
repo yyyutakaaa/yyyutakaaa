@@ -1,11 +1,12 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-mobile.svg">
-  <img src="assets/header.svg" width="100%" alt="Mehdi Oulad Khlie, system and network administration student at HOGENT in Ghent, looking for an internship">
+  <img src="assets/header.svg" width="100%" alt="Mehdi Oulad Khlie, system and network administration student at HOGENT in Ghent, looking for a job">
 </picture>
 
-I'm Mehdi, 20, second year System and Network Administration student at HOGENT in Ghent. I like building my own tools and apps, and I'm always working on something.
-
-Right now I'm looking for an **internship in sysadmin or networking**. I'm also Microsoft 365 Fundamentals certified.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/about-mobile.svg">
+  <img src="assets/about.svg" width="100%" alt="Yo I'm Mehdi and I'm 20. I like building my own tools and apps. There is always something I'm working on. Second year System and Network Administration at HOGENT. Microsoft 365 Fundamentals certified. Looking for a job in system administration or networking.">
+</picture>
 
 <a href="https://mehdioul.dev"><img src="assets/btn-website.svg" height="40" alt="Website: mehdioul.dev"></a>
 <a href="mailto:mehdi.ouladkhlie@outlook.be"><img src="assets/btn-mail.svg" height="40" alt="Mail me"></a>
@@ -14,18 +15,11 @@ Right now I'm looking for an **internship in sysadmin or networking**. I'm also 
 <br>
 
 <a href="https://github.com/yyyutakaaa/Muted">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/muted-mobile.svg">
-    <img src="assets/muted.svg" width="100%" alt="Muted, realtime noise suppression for your microphone on Windows">
-  </picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/muted-mobile.svg">
+  <img src="assets/muted.svg" width="100%" alt="Muted cleans up your microphone in realtime on Windows. My main project and I'm proud of it. People hear you and not your keyboard or fan. Runs on your own computer: no cloud, no account and no telemetry. Works with any call app: Discord, Teams, Zoom or your game, you just need a virtual audio cable. Does more than noise: also removes echo and has push to talk and your own profiles. Free and open source: written in C# so go check the code.">
+</picture>
 </a>
-
-Muted is my main project and the one I'm most proud of. It cleans up your microphone in realtime, so people on the other end hear you and not your keyboard, fan or background.
-
-- **Runs on your own PC.** No cloud, no account, no telemetry
-- **Works in any call app.** Discord, Teams, Zoom or your game, through a virtual audio cable
-- **More than noise.** Echo cancellation, voice gate, push to talk and audio profiles
-- **Free and open source.** Written in C#, MIT licensed
 
 <a href="https://github.com/yyyutakaaa/Muted"><img src="assets/btn-muted.svg" height="40" alt="Check out Muted"></a>
 <a href="https://github.com/yyyutakaaa/Muted/releases/latest"><img src="assets/btn-download.svg" height="40" alt="Download the latest version of Muted"></a>
@@ -37,7 +31,7 @@ Muted is my main project and the one I'm most proud of. It cleans up your microp
   <img src="assets/stack.svg" width="100%" alt="Systems: Windows Server, Active Directory, Linux, Azure. Scripting: PowerShell, Bash, Python. Building: C#, JavaScript, Supabase, Vercel. Tools: Git, GitHub, Docker.">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yyyutakaaa/yyyutakaaa/output/github-snake-dark.svg">
@@ -46,4 +40,9 @@ Muted is my main project and the one I'm most proud of. It cleans up your microp
 
 <br>
 
-Got a project, an internship or just wanna talk tech? [Hit me up](mailto:mehdi.ouladkhlie@outlook.be)
+<a href="mailto:mehdi.ouladkhlie@outlook.be">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/footer-mobile.svg">
+  <img src="assets/footer.svg" width="100%" alt="Got a job, a project or just want to talk tech? Hit me up">
+</picture>
+</a>
